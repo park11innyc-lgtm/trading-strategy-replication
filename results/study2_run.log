@@ -1,0 +1,64 @@
+rep/study2.py:128: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  x = (H[SUBSETS[sub]] * w).sum(1) - REBAL_COST
+rep/study2.py:128: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  x = (H[SUBSETS[sub]] * w).sum(1) - REBAL_COST
+rep/study2.py:128: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  x = (H[SUBSETS[sub]] * w).sum(1) - REBAL_COST
+rep/study2.py:128: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  x = (H[SUBSETS[sub]] * w).sum(1) - REBAL_COST
+rep/study2.py:128: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  x = (H[SUBSETS[sub]] * w).sum(1) - REBAL_COST
+rep/study2.py:128: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  x = (H[SUBSETS[sub]] * w).sum(1) - REBAL_COST
+rep/study2.py:128: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  x = (H[SUBSETS[sub]] * w).sum(1) - REBAL_COST
+rep/study2.py:128: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  x = (H[SUBSETS[sub]] * w).sum(1) - REBAL_COST
+rep/study2.py:128: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  x = (H[SUBSETS[sub]] * w).sum(1) - REBAL_COST
+rep/study2.py:145: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  xb = (H[list(members)] * wb).sum(1) - REBAL_COST
+rep/study2.py:146: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  xb_fit = (Fdev[list(members)] * wb).sum(1) - REBAL_COST
+rep/study2.py:174: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  f"ALL-EW fit Sharpe {B.sr((Fdev*W[('ALL','EW')]).sum(1)-REBAL_COST)*np.sqrt(12):.2f}",
+# Study 2 results — holdout 2013-01..2022-12, one read (unlock 5caa4a7dc7)
+
+SPA p (9 primary combos vs cash) = 0.1524
+
+| id | hold_months | hold_sr | hold_mean_pct | p_mid | holm | dsr | H1 | H2 | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| ALL-EW | 120 | 0.29 | 0.117 | 0.2554 | False | 0.364 | False | False | NO |
+| ALL-IV | 120 | 0.34 | 0.133 | 0.1964 | False | 0.423 | False | False | NO |
+| ALL-STACK | 120 | 0.47 | 0.185 | 0.1244 | False | 0.581 | False | False | NO |
+| XS-EW | 120 | 0.02 | 0.01 | 0.4928 | False | 0.112 | False | False | NO |
+| XS-IV | 120 | 0.04 | 0.024 | 0.4673 | False | 0.127 | False | False | NO |
+| XS-STACK | 120 | 0.12 | 0.071 | 0.4038 | False | 0.18 | False | False | NO |
+| TIMING-EW | 120 | 0.49 | 0.353 | 0.0545 | False | 0.603 | False | False | NO |
+| TIMING-IV | 120 | 0.47 | 0.307 | 0.0625 | False | 0.578 | False | False | NO |
+| TIMING-STACK | 120 | 0.53 | 0.347 | 0.0525 | False | 0.655 | False | False | NO |
+
+## Search arm (the snooping measurement)
+Best of 196,605 subset x method combinations on the fit window: SEARCH-STACK of SIZE,VALUE,MOM,LTREV,PROF,ACCR,NSI,IVOL,SMA10,HALLOWEEN
+fit Sharpe 1.09, fit-window DSR with N=196,605: 0.996; holdout Sharpe 0.63, mean 0.243%/mo, p 0.042, H1 False, H2 False
+
+## Diversification arithmetic (fit window)
+mean component Sharpe 0.31, mean pairwise corr 0.029, predicted 16-way Sharpe 1.04; ALL-EW fit Sharpe 0.88
+
+## Study-1 holdout confirmation (annualized net Sharpe, 2013-2022)
+
+| id | SIZE | VALUE | MOM | STREV | LTREV | PROF | ASSETG | ACCR | NSI | IVOL | EP | SMA10 | HALLOWEEN | TSMOM | TOM | MONDAY |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| hold_sr | -0.26 | -0.15 | 0.12 | -0.28 | -0.04 | 0.42 | 0.26 | -0.11 | 0.42 | 0.21 | -0.13 | 0.86 | 0.52 | 0.33 | -0.04 | 0.26 |
+
+weights:
+combo
+ALL-EW          {"SIZE": 0.062, "VALUE": 0.062, "MOM": 0.062, ...
+ALL-IV          {"SIZE": 0.049, "VALUE": 0.053, "MOM": 0.034, ...
+ALL-STACK       {"SIZE": 0.032, "VALUE": 0.056, "MOM": 0.059, ...
+XS-EW           {"SIZE": 0.091, "VALUE": 0.091, "MOM": 0.091, ...
+XS-IV           {"SIZE": 0.081, "VALUE": 0.086, "MOM": 0.056, ...
+XS-STACK        {"SIZE": 0.054, "VALUE": 0.095, "MOM": 0.101, ...
+TIMING-EW       {"SMA10": 0.2, "HALLOWEEN": 0.2, "TSMOM": 0.2,...
+TIMING-IV       {"SMA10": 0.187, "HALLOWEEN": 0.208, "TSMOM": ...
+TIMING-STACK    {"SMA10": 0.223, "HALLOWEEN": 0.306, "TSMOM": ...
