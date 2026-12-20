@@ -1,0 +1,18 @@
+id,t_pub,mean_pub_pct_month,source,comparability_note
+SIZE,2.92,,Banz 1981 Table 1 p.9 (third-party scan; check vs DOI),"t of GLS size slope gamma2 (-0.052%/mo per unit ln ME, sign flipped to small-minus-big); not a decile-spread t"
+VALUE,,1.53,Fama-French 1992 Table IV p.441 (people.hec.edu PDF),"equal-weighted decile spread, French file is value-weighted"
+MOM,3.07,0.95,Jegadeesh-Titman 1993 Table I p.70 (third-party copy; check vs DOI),"J=6,K=6 no skip; French file is 12-2 formation, monthly rebalanced, value-weighted"
+STREV,,,UNCONFIRMED,
+LTREV,,,UNCONFIRMED,
+PROF,,,UNCONFIRMED,
+ASSETG,,,UNCONFIRMED,
+ACCR,,,UNCONFIRMED,
+NSI,,,UNCONFIRMED,
+LOWBETA,,,UNCONFIRMED,
+IVOL,,,UNCONFIRMED,
+EP,,,UNCONFIRMED,
+SMA10,,,UNCONFIRMED (author PDF obtained; 10-month table not read),
+HALLOWEEN,,,UNCONFIRMED,
+TSMOM,,,UNCONFIRMED (publisher PDF; table not read),
+TOM,,,UNCONFIRMED,
+MONDAY,,,UNCONFIRMED,

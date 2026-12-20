@@ -1,0 +1,5 @@
+data/raw/
+data/dev/
+data/holdout_sealed/
+__pycache__/
+.pytest_cache/
