@@ -127,7 +127,8 @@ All tests are on the study-1 OOS window, net of base costs.
 - **PASS** requires reproduction (or partial), at least 60 OOS months, T1, T2, Holm and DSR.
 
 **Known-answer validation** on synthetic data, before registration:
-- pure-noise series exceed T1 at about the nominal rate and never survive Holm as a batch;
+- pure-noise series pass T1 no more often than the nominal 5% allows (at most 8 of 60 runs) and
+  never survive Holm as a batch;
 - a planted Sharpe-1 stream passes T1 and T2;
 - a static exposure fails the shift null while true regime timing passes it;
 - SPA detects a planted edge but not noise;
