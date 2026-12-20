@@ -50,3 +50,20 @@ holdout split, because there are no combinations to fit.
 
 Fails if: any batch-2 result is computed before steps 1-2 are committed, or a batch-2 number is used to
 revise study 1 or study 2.
+
+## Addenda
+**Addendum B2-1 (2026-12-20, before any Dukascopy download).**
+- **OVN shift null dropped.** OVN holds the same position every day, so a day-level circular shift is
+  meaningless and would fail it by construction. OVN is judged on T1, T2, Holm and DSR.
+- **Figures recorded** in `rep/published_b2.csv`. FXMOM is from the JFE article; IMOM is from the authors'
+  2015 working-paper draft (journal version not read); OVN is UNCONFIRMED.
+- **Code and tests committed:** `rep/batch2.py` and `tests/test_batch2.py`, using 30-minute bars for
+  USA500, since every rule time sits on that grid. Tests cover a planted intraday edge (found, and it beats
+  the shift null), noise (not significant), DST alignment, spread charging and USDxxx inversion.
+
+**Status: ON HOLD, not run.** Dukascopy's terms of use (dukascopy.com legal pages, §3 "Restrictions on
+Use", read through a summarising fetch and still to be checked word for word) restrict access by automated
+tools, limit use to non-commercial private use, and bar republishing analysis. A bulk download for a public
+paper is likely outside those terms. Batch 2 runs only on a source whose licence allows it, or after the author
+reads the terms and decides. Changing source is a new addendum before any data is loaded; the rules above
+are data-agnostic. The registration is kept as written.

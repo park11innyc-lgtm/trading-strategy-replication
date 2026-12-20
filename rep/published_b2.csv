@@ -1,0 +1,4 @@
+id,t_pub,mean_pub_pct_month,source,comparability_note
+IMOM,4.36,0.556,"Gao, Han, Li & Zhou working-paper draft (2015), Table 4 Panel A: 6.67% p.a., t 4.36, Sharpe 1.08, SPY Feb 1993-Dec 2013; JFE 2018 version not read","draft, not the journal version; SPY vs USA500 CFD"
+FXMOM,5.31,0.788,"Menkhoff, Sarno, Schmeling & Schrimpf (2012) JFE 106(3) Table 1: MOM(1,1) 9.46% p.a., t 5.31 (Newey-West), 48 currencies 1976-2010","48 currencies incl. emerging vs 9 G10 here; NW t vs iid t"
+OVN,,,UNCONFIRMED (SSRN 1004081 not readable),
