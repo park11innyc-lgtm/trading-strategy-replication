@@ -45,6 +45,9 @@ def main():
     rows, monthly_net = [], {}
     trials = os.path.join(ROOT, "results", "TRIALS.jsonl")
     for s in S:
+        if s.get("skip"):
+            print(f"SKIP {s['id']}: {s['skip']}")
+            continue
         out, legs = build(s, "base")
         stress, _ = build(s, "stress")
         freq = "d" if s["kind"] == "td" else "m"

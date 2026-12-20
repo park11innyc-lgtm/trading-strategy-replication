@@ -87,4 +87,11 @@ survive Holm as a batch; a planted edge (Sharpe 1.0, 240 months) must pass T1 an
 refuse without an unlock; the runner must refuse a dirty registration.
 
 ## Addenda
-(none)
+**Addendum 1 (2026-12-20, after data fetch, before any return was computed).** Only file start dates and
+column headers were inspected. `Portfolios_Formed_on_BETA` starts 1963-07, so LOWBETA's registered IS window
+(1931-1965) leaves under 30 months, too few for the trailing 36-60 month betas. LOWBETA is dropped from batch 1
+as UNTESTABLE (candidate for batch 2 with stock-level data). Batch 1 = 16 strategies; Holm family = 16.
+Also noted: NI deciles exclude negative issuers (`< 0`, `ZERO` columns), so NSI = lowest positive-issuance
+decile minus highest; AC/INV/OP/NI/RESVAR start 1963-07, so ACCR's IS window is 1963-07..1991-12 as registered.
+Data: `data/MANIFEST.json` (sha256 of each zip and of each holdout file), fetched 2026-12-20 with
+`rep.data.fetch_and_split` (Python urllib), source files run to 2026-10; nothing after 2022-12-31 written.

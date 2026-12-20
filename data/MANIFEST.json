@@ -1,0 +1,130 @@
+{
+ "F-F_Research_Data_Factors": {
+  "zip_sha256": "f1a8f8fbe751f733e5d4382744cbf0732160a288f10af8aba400867d8fa029ba",
+  "dev_rows": 1038,
+  "dev_first": "1926-07-31",
+  "hold_rows": 120,
+  "hold_sha256": "d24accb876165af4f379fc77baeb47eefd32ec50d27296aa03874f1733560253",
+  "source_last": "2026-10-31"
+ },
+ "F-F_Research_Data_Factors_daily": {
+  "zip_sha256": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa",
+  "dev_rows": 22881,
+  "dev_first": "1926-07-01",
+  "hold_rows": 2518,
+  "hold_sha256": "fb4937c2a455efacb4097a8c73ca39897e9460a4d9cd854e6dd960f815391462",
+  "source_last": "2026-10-30"
+ },
+ "F-F_Momentum_Factor": {
+  "zip_sha256": "ea83a1f0152077a624330ebe273e38b7e2c817c51950acf5365fd299b25ac60b",
+  "dev_rows": 1032,
+  "dev_first": "1927-01-31",
+  "hold_rows": 120,
+  "hold_sha256": "b81d160db1ab8b647a3b0ff656673c716873ad743242162f7f66e302e815483a",
+  "source_last": "2026-10-31"
+ },
+ "F-F_ST_Reversal_Factor": {
+  "zip_sha256": "a9c6e5d04ecc54a4fe9d0a5809c7e05f660d3ae49160d8366a66556a1a084c47",
+  "dev_rows": 1043,
+  "dev_first": "1926-02-28",
+  "hold_rows": 120,
+  "hold_sha256": "e0647972859a5f01c11eeafd438ed262eeb6b8e6c779e94359a35b0cc5d81e1e",
+  "source_last": "2026-10-31"
+ },
+ "Portfolios_Formed_on_ME": {
+  "zip_sha256": "5b61b609843097bb500b3ae5e749769f8bdd8c625e285ca998da83f9400acf09",
+  "dev_rows": 1038,
+  "dev_first": "1926-07-31",
+  "hold_rows": 120,
+  "hold_sha256": "cf6788f15402e4c9d04ed0bdabad48ca11efe8d15bcc0e6cdb8e146012f99785",
+  "source_last": "2026-10-31"
+ },
+ "Portfolios_Formed_on_BE-ME": {
+  "zip_sha256": "c1c0a2ed9c8e95a3d2a3ec5462bbf142a231eb3f62084ad3df8b494477375809",
+  "dev_rows": 1038,
+  "dev_first": "1926-07-31",
+  "hold_rows": 120,
+  "hold_sha256": "59bcdf21d80298b0b1b4c49c5f9cd5bd075997daa35fef3039f921af49af436e",
+  "source_last": "2026-10-31"
+ },
+ "10_Portfolios_Prior_12_2": {
+  "zip_sha256": "3e998f9accb367c4085a889757fd9e36aa0e24734393f4a5aa11f8a6f9cea9f1",
+  "dev_rows": 1032,
+  "dev_first": "1927-01-31",
+  "hold_rows": 120,
+  "hold_sha256": "62f9f383ea4d6db7903d0a0636b607c86dcc9e2afd471fc4a193ee00cfc57c81",
+  "source_last": "2026-10-31"
+ },
+ "10_Portfolios_Prior_1_0": {
+  "zip_sha256": "1765ec7a593a80d66395877d95813871f16303c2ff4840c6eb969263080ada91",
+  "dev_rows": 1043,
+  "dev_first": "1926-02-28",
+  "hold_rows": 120,
+  "hold_sha256": "11018f18d97f47bbde9851e98673da23a8d29b81023dc84857e0aa5ac0679361",
+  "source_last": "2026-10-31"
+ },
+ "10_Portfolios_Prior_60_13": {
+  "zip_sha256": "61ffbc3d0178dfe5428e4541ca672a9fafc92f80a0cbe977d2e64ce0e79d68d8",
+  "dev_rows": 984,
+  "dev_first": "1931-01-31",
+  "hold_rows": 120,
+  "hold_sha256": "e248c374cd96705bd64706b7aa7418974f9778db9ffc5618dace72f3e370b9d0",
+  "source_last": "2026-10-31"
+ },
+ "Portfolios_Formed_on_OP": {
+  "zip_sha256": "5fe6dc4e9d4d6b1bcc5e58843063daea70306bedda3c9ec73dc070dd777c3a72",
+  "dev_rows": 594,
+  "dev_first": "1963-07-31",
+  "hold_rows": 120,
+  "hold_sha256": "17d2c02b272799b27953197e2c1f3f709ef6473215b16d07c09d6ac1d5154787",
+  "source_last": "2026-10-31"
+ },
+ "Portfolios_Formed_on_INV": {
+  "zip_sha256": "24e4fa5c59744a90f4c96bc8d7afe279f633de2507df0193c560d239d44594d4",
+  "dev_rows": 594,
+  "dev_first": "1963-07-31",
+  "hold_rows": 120,
+  "hold_sha256": "a1ff7af8d6f808a9f545720bc391931d89c9506e843dcdc9c9da5462613de221",
+  "source_last": "2026-10-31"
+ },
+ "Portfolios_Formed_on_AC": {
+  "zip_sha256": "63a539725fd3d96265edb96dc66785adc251fe165435957b1a602c833d40006d",
+  "dev_rows": 594,
+  "dev_first": "1963-07-31",
+  "hold_rows": 120,
+  "hold_sha256": "aa7a520401467562f9d7d3204be80fd5198d7b3db2625946bd615c52d634d97d",
+  "source_last": "2026-10-31"
+ },
+ "Portfolios_Formed_on_NI": {
+  "zip_sha256": "0f04d5d790f69db8c1a73c22729bb5e50b8938e5e52be7039d06a8eb8a832582",
+  "dev_rows": 594,
+  "dev_first": "1963-07-31",
+  "hold_rows": 120,
+  "hold_sha256": "67dcf4d3a4704c60a688fd113282fa5e089da38ec877a58dd077f16901277ac3",
+  "source_last": "2026-10-31"
+ },
+ "Portfolios_Formed_on_BETA": {
+  "zip_sha256": "55bb3fec45e05f862bbc0b94729f743dd5b6863d631071a53d7582dde299f6db",
+  "dev_rows": 594,
+  "dev_first": "1963-07-31",
+  "hold_rows": 120,
+  "hold_sha256": "dd0be5371fd30838d6ff49ec9d178b7c628d91044152f492154bc2e3758cd158",
+  "source_last": "2026-10-31"
+ },
+ "Portfolios_Formed_on_RESVAR": {
+  "zip_sha256": "223345f8c9f4499a5a0e77d10663c7c6723b5b9117ceb54be4209de8c9ae2b36",
+  "dev_rows": 594,
+  "dev_first": "1963-07-31",
+  "hold_rows": 120,
+  "hold_sha256": "451970203458b877f1e0b6e53038586c4390195572ef8630caf5355358118067",
+  "source_last": "2026-10-31"
+ },
+ "Portfolios_Formed_on_E-P": {
+  "zip_sha256": "415972278d479514fe04f5771a4c6ee4d847814a4979031426045f0c79d07398",
+  "dev_rows": 738,
+  "dev_first": "1951-07-31",
+  "hold_rows": 120,
+  "hold_sha256": "d8d68a8a3fc2970105b3ef1b4e9177bebd3bc9ffb3304029a116dbdc5aa5e5d3",
+  "source_last": "2026-10-31"
+ }
+}
