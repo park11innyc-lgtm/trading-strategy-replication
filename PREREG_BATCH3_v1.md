@@ -52,3 +52,8 @@ study-2 combinations and cannot change studies 1-2 or batch 2.
 
 Fails if: a batch-3 result is computed before this file and the batch-3 code are committed, data after
 2022-12-31 is loaded, or variant A is reported as a pass.
+
+## Addenda
+**Addendum B3-1 (2026-12-22, before any data was loaded).** B3-IBS uses QQQ daily bars from FirstRate Data
+(licence permits published academic papers; raw data not redistributed). Its history starts 2000-01-03, so
+IS = 2000-01 to 2013-12. OOS and every rule are unchanged. Not run until the file is bought.

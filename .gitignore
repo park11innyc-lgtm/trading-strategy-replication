@@ -4,3 +4,4 @@ data/holdout_sealed/
 __pycache__/
 .pytest_cache/
 data/b2/raw/
+data/h10/fx_daily.csv

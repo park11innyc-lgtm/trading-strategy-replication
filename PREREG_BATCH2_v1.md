@@ -67,3 +67,23 @@ tools, limit use to non-commercial private use, and bar republishing analysis. A
 paper is likely outside those terms. Batch 2 runs only on a source whose licence allows it, or after the author
 reads the terms and decides. Changing source is a new addendum before any data is loaded; the rules above
 are data-agnostic. The registration is kept as written.
+
+**Addendum B2-2 (2026-12-22, source change; before any batch-2 return was computed).** the author wants results
+he can share, so batch 2 leaves Dukascopy. Its terms, now read word for word, allow only "personal,
+non-commercial use" and ban any "bot" or "program" without "prior express written consent".
+
+*FXMOM: runs now on Federal Reserve H.10 noon rates (public domain, cite the Board).*
+- Same 9 currencies and rule. Euro before 1999 = Deutsche mark at 1.95583. Only dates, row counts, gaps and
+  the largest one-day moves were inspected.
+- IS becomes the paper's own sample, 1976-01 to 2010-01 (H.10 starts in 1971; Dukascopy started in 2003).
+  OOS stays 2011-01 to 2022-12.
+- H.10 has no bid/ask. Cost = 3 bps per unit traded, stress 6 bps (assumed, not measured).
+- Spot returns only. The published figure includes interest differentials, 48 currencies and Newey-West
+  errors. Omitting interest can bias either way; the earlier claim that it favours a pass is withdrawn.
+- The family stays 3 although FXMOM runs first: Holm threshold fixed at 0.05/3 whatever the others do.
+- DSR: N = 28, var_SR = 1/T (sampling variance under no skill), since one strategy has no cross-section.
+
+*IMOM and OVN: move to SPY from FirstRate Data; not run until the file is bought.*
+- Its licence permits published academic papers if raw data is not redistributed. Bars start 2000-01-03.
+- IS: IMOM 2000-01 to 2013-12; OVN 2000-01 to 2006-12. OOS unchanged (2014-01 and 2011-01 to 2022-12).
+- Trade bars, no quotes: 1 bp per side, stress 2 bps. Overnight returns use dividend-adjusted prices.
