@@ -15,3 +15,4 @@
 {"id": "TOM", "phase": "study1_oos", "cost": "base", "commit": "32bda81a7416575a19c20173693abc422ff0964a"}
 {"id": "MONDAY", "phase": "study1_oos", "cost": "base", "commit": "32bda81a7416575a19c20173693abc422ff0964a"}
 {"id": "study2", "primary": 9, "search": 196605, "commit": "1c30acfad42e08d3c1b185b42c30415cf69ab963"}
+{"id": "FXMOM", "phase": "batch2_oos", "commit": "e51efab8335718e2466f9eb6170aa649e3eac6b8"}

@@ -1,0 +1,21 @@
+{
+ "commit": "e51efab8335718e2466f9eb6170aa649e3eac6b8",
+ "id": "FXMOM",
+ "t_rep_is": 2.24,
+ "reproduction": "PARTIAL",
+ "oos_months": 144,
+ "oos_sr_net": -0.17,
+ "oos_sr_stress": -0.32,
+ "p_mid": 0.7216391804097951,
+ "T1": false,
+ "shift_p": NaN,
+ "T2": false,
+ "is_months": 409,
+ "is_mean_pct": 0.277,
+ "is_sr_gross": 0.38,
+ "oos_mean_gross_pct": -0.007,
+ "oos_mean_net_pct": -0.086,
+ "holm": false,
+ "dsr": 0.004,
+ "verdict": "FAIL"
+}
