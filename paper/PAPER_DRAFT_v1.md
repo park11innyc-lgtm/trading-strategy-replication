@@ -1,7 +1,7 @@
 # Published, Decayed, and Not Rescued: A Pre-Registered Test of Sixteen Classic Trading Strategies and of Combining the Failures
 
 **Parker Levin**, University of Miami
-Draft v1, 2026-12-20. Not for circulation. Publishing waits on the author's decision.
+Draft v1, 2026-12-20, revised 2026-12-22. Not for circulation. Publishing waits on the author's decision.
 
 ## Abstract
 
@@ -19,7 +19,9 @@ search over all 196,605 subset-method combinations found one with an in-sample S
 survived a Deflated Sharpe correction for all 196,605 trials (DSR 0.996). On the holdout its Sharpe fell to
 0.63 and it failed both the no-skill null and the factor baseline. Diversifying across decayed anomalies
 lowers variance but does not restore the mean, and an in-sample multiple-testing correction did not detect
-the decay that the holdout exposed.
+the decay that the holdout exposed. A separately registered extension tested currency momentum on Federal
+Reserve exchange rates, and it also failed out of sample. Three further registered tests, on SPY and QQQ,
+were not run because the data costs money.
 
 ## 1. Introduction
 
@@ -147,7 +149,9 @@ All tests are on the study-1 OOS window, net of base costs.
 **Out of sample.** Zero of sixteen passed (Table 2). Fourteen FAIL; PROF (24 months) and TSMOM (36) are
 UNDERPOWERED.
 
-Table 2. Study 1, OOS (paper sample end → 2012-12), net of base costs. Sharpe annualised.
+Table 2. Study 1, OOS (paper sample end → 2012-12), net of base costs. Sharpe annualised. The T1 column is
+the bootstrap part only. The circular-shift p-values for the timing rules are SMA10 0.016, HALLOWEEN 0.094,
+TSMOM 0.769, TOM 0.005 and MONDAY 0.007, so HALLOWEEN and TSMOM also miss the shift null.
 
 | Id | Repro | IS t | OOS months | OOS Sharpe | Stress Sharpe | OOS/IS mean | p (6) | DSR | T1 | T2 | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -242,20 +246,20 @@ after. Only the sealed holdout caught this.
 ## 8. Limits
 
 1. **Thirteen of sixteen reproductions are unverifiable.** We could confirm published figures from the
-   papers for only three strategies before the run. The rest are exploratory. A library-access pass to fill
-   them is the first revision.
+   papers for only three strategies before the run. The rest are exploratory. The registration froze the
+   published-figures file at the study-1 run, so figures found later could be shown for context but could
+   not change these labels.
 2. **Value-weighted French portfolios** are not the papers' constructions. The results speak to these
    anomalies as an investor could hold them from public data, not to the original tables.
-3. **Approximate costs.** Turnover tiers are class averages, not measured turnover, and borrowing costs
-   and short-sale constraints are ignored. Both biases favour the strategies, so they strengthen the null
-   result rather than weaken it.
+3. **Approximate costs.** Turnover tiers are class averages, not measured turnover, which could err in
+   either direction. Borrowing costs and short-sale constraints are ignored, which favours the strategies.
 4. **One market, one period.** US equities only, and a holdout dominated by one bull decade. A NO here does
    not mean these ideas never work; it means they did not earn a reliable premium over free factors in this
    test.
 5. **The holdout is spent.** Any further test of these hypotheses needs new data.
-6. **Small batch.** Sixteen strategies is far fewer than the 200+ in Chen and Zimmermann. Batch 2
-   (Appendix C) adds intraday and FX strategies on separate data and is pre-registered so that it cannot
-   change the verdicts here.
+6. **Small batch.** Sixteen strategies is far fewer than the 200+ in Chen and Zimmermann. The
+   registered extension (Appendix C) was meant to add four strategies on other data. Only one was run; the
+   other three were **not run because of data cost**, so this paper says nothing about whether they work.
 
 ## 9. Conclusion
 
@@ -275,6 +279,7 @@ in the search can still fail out of sample. A sealed, single-read holdout is wha
 - Black, F., Jensen, M., Scholes, M. (1972). The capital asset pricing model: some empirical tests. In *Studies in the Theory of Capital Markets*.
 - Bouman, S., Jacobsen, B. (2002). The Halloween indicator. *American Economic Review* 92, 1618-1635.
 - Chen, A., Zimmermann, T. (2022). Open source cross-sectional asset pricing. *Critical Finance Review* 11, 207-264.
+- Cliff, M., Cooper, M., Gulen, H. (2008). Return differences between trading and non-trading hours: like night and day. Working paper.
 - Cooper, M., Gulen, H., Schill, M. (2008). Asset growth and the cross-section of stock returns. *Journal of Finance* 63, 1609-1651.
 - De Bondt, W., Thaler, R. (1985). Does the stock market overreact? *Journal of Finance* 40, 793-805.
 - Faber, M. (2007). A quantitative approach to tactical asset allocation. *Journal of Wealth Management* 9(4), 69-79.
@@ -282,6 +287,7 @@ in the search can still fail out of sample. A sealed, single-read holdout is wha
 - Frazzini, A., Pedersen, L. (2014). Betting against beta. *Journal of Financial Economics* 111, 1-25.
 - French, K. (1980). Stock returns and the weekend effect. *Journal of Financial Economics* 8, 55-69.
 - Hansen, P. (2005). A test for superior predictive ability. *Journal of Business & Economic Statistics* 23, 365-380.
+- Gao, L., Han, Y., Li, S. Z., Zhou, G. (2018). Market intraday momentum. *Journal of Financial Economics* 129, 394-414.
 - Harvey, C., Liu, Y., Zhu, H. (2016). … and the cross-section of expected returns. *Review of Financial Studies* 29, 5-68.
 - Holm, S. (1979). A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics* 6, 65-70.
 - Hou, K., Xue, C., Zhang, L. (2020). Replicating anomalies. *Review of Financial Studies* 33, 2019-2133.
@@ -290,14 +296,15 @@ in the search can still fail out of sample. A sealed, single-read holdout is wha
 - Jensen, T., Kelly, B., Pedersen, L. (2023). Is there a replication crisis in finance? *Journal of Finance* 78, 2465-2518.
 - Lakonishok, J., Smidt, S. (1988). Are seasonal anomalies real? A ninety-year perspective. *Review of Financial Studies* 1, 403-425.
 - McLean, R. D., Pontiff, J. (2016). Does academic research destroy stock return predictability? *Journal of Finance* 71, 5-32.
+- Menkhoff, L., Sarno, L., Schmeling, M., Schrimpf, A. (2012). Currency momentum strategies. *Journal of Financial Economics* 106, 660-684.
 - Moskowitz, T., Ooi, Y. H., Pedersen, L. (2012). Time series momentum. *Journal of Financial Economics* 104, 228-250.
 - Novy-Marx, R. (2013). The other side of value: the gross profitability premium. *Journal of Financial Economics* 108, 1-28.
 - Novy-Marx, R., Velikov, M. (2016). A taxonomy of anomalies and their trading costs. *Review of Financial Studies* 29, 104-147.
 - Pontiff, J., Woodgate, A. (2008). Share issuance and cross-sectional returns. *Journal of Finance* 63, 921-945.
 - Sloan, R. (1996). Do stock prices fully reflect information in accruals and cash flows about future earnings? *The Accounting Review* 71, 289-315.
-- White, H. (2000). A reality check for data snooping. *Econometrica* 68, 1097-1126.
 
-Citation details (volumes, pages) to be checked against each journal before circulation.
+Journal, volume, pages and year were checked against Crossref on 2026-12-22 for every entry except Black,
+Jensen and Scholes (1972), Cliff, Cooper and Gulen (2008) and Holm (1979), which returned no match.
 
 ## Appendix A. Reproducibility: commit trail
 
@@ -312,6 +319,10 @@ Repository `this repository` (local git). Each step is one commit, in this order
 | `5caa4a7` | Study 2 registration (prereg, code, tests) |
 | `1c30acf` | Holdout unlock naming `5caa4a7` |
 | `b463e77` | Study 2 verdict (single holdout read) |
+| `dcfe5ce` | Batch-2 registration (currency momentum, intraday momentum, overnight returns) |
+| `0feae3d` | Batch-3 registration (IBS on QQQ) |
+| `e51efab` | Data-source addenda, currency-momentum runner and tests; no returns computed |
+| `450ce75` | Currency-momentum verdict |
 
 To reproduce, from the repository root:
 1. `python -c "from rep.data import fetch_and_split; fetch_and_split()"`. French files are revised yearly,
@@ -319,7 +330,10 @@ To reproduce, from the repository root:
 2. `python -m rep.run_batch1`
 3. `python -m rep.study2`
 
-Tests: `python -m pytest tests` (11 known-answer tests, synthetic data only).
+4. `python -m rep.fed_h10`, then `python -m rep.run_fxmom` (Appendix C)
+
+Tests: `python -m pytest tests` (19 tests, synthetic data only). `python tools/check_paper.py` compares
+Tables 2-4 with the result files.
 
 ## Appendix B. Published figures used for reproduction
 
@@ -327,8 +341,38 @@ See `PUBLISHED_FIGURES_v1.md`. Confirmed from primary sources: Banz (1981) Table
 Tables III-IV, Jegadeesh-Titman (1993) Table I, McLean-Pontiff (2016) abstract. Two of these copies are
 third-party scans, to be checked against the DOI.
 
-## Appendix C. Batch 2 (registered, not yet run)
+## Appendix C. Registered extension: one test run, three not run
 
-`PREREG_BATCH2_v1.md` registers three intraday and FX strategies on Dukascopy data. They are tested
-separately and cannot change any verdict above: the study-1 verdicts and study-2 pool are committed,
-batch 2 is its own Holm family, and its strategies never enter the study-2 combinations.
+Four more strategies were registered after study 2. They are separate Holm families, they never enter the
+study-2 combinations, and they cannot change any verdict above.
+
+Table 4. Status of the registered extension.
+
+| Strategy | Paper | Status |
+|---|---|---|
+| Currency momentum | Menkhoff, Sarno, Schmeling & Schrimpf (2012) | Run: FAIL |
+| Intraday momentum, SPY | Gao et al. (2018) | **Not run: data cost** |
+| Overnight returns, SPY | Cliff, Cooper & Gulen (2008) | **Not run: data cost** |
+| Internal bar strength, QQQ | practitioner rule; no paper confirmed | **Not run: data cost** |
+
+**Currency momentum.** Nine G10 currencies against the dollar, long the three with the highest prior-month
+return and short the three with the lowest, on Federal Reserve H.10 noon rates (public domain; source: Board
+of Governors of the Federal Reserve System).
+
+| | 1976-01 to 2010-01 | 2011-01 to 2022-12 |
+|---|---|---|
+| Months | 409 | 144 |
+| Mean before costs, %/mo | 0.277 (published 0.788) | -0.007 |
+| t before costs | 2.24 (published 5.31) | -0.05 |
+| Net Sharpe | not reported | -0.17 (-0.32 at double costs) |
+
+It reproduced partly in sample and failed out of sample (p = 0.72, DSR 0.004). This is a simpler version than
+the paper's: 9 currencies instead of 48, spot returns without interest differentials, and assumed costs of
+3 bps per unit traded.
+
+**The three tests not run.** Rules, windows and corrections were registered, but no return was computed and
+no data was loaded for any of them. A free source we considered (Dukascopy) allows only personal,
+non-commercial use and bars automated download without written consent. The licensed source we chose permits
+published research but charges for each ticker, and we decided not to buy it. That decision came after the
+currency result was known. The currency test keeps its registered Holm threshold of 0.05/3 although two of
+the three tests in its family were not run. These are missing results, not failures.

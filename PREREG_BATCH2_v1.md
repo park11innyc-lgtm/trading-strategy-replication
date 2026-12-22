@@ -87,3 +87,7 @@ non-commercial use" and ban any "bot" or "program" without "prior express writte
 - Its licence permits published academic papers if raw data is not redistributed. Bars start 2000-01-03.
 - IS: IMOM 2000-01 to 2013-12; OVN 2000-01 to 2006-12. OOS unchanged (2014-01 and 2011-01 to 2022-12).
 - Trade bars, no quotes: 1 bp per side, stress 2 bps. Overnight returns use dividend-adjusted prices.
+
+**Addendum B2-3 (2026-12-22): NOT RUN, data cost.** The author decided not to buy the FirstRate Data files
+($199.95 per ticker). IMOM and OVN (SPY) are therefore not run. No data was loaded and no return was computed. This is a missing result, not a FAIL.
+The registration stands if the data is ever obtained. FXMOM's Holm threshold stays 0.05/3.
