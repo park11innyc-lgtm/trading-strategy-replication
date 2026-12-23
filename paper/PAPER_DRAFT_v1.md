@@ -1,7 +1,7 @@
 # Published, Decayed, and Not Rescued: A Pre-Registered Test of Sixteen Classic Trading Strategies and of Combining the Failures
 
 **Parker Levin**, University of Miami
-Draft v1, 2026-12-20, revised 2026-12-22. Not for circulation. Publishing waits on the author's decision.
+Working paper, version 1, 2026-12-22. Not peer reviewed. Research only, not investment advice.
 
 ## Abstract
 
@@ -12,7 +12,8 @@ its original paper's sample through 2012. It was charged trading costs and had t
 no-skill null, beat free factor baselines and survive Holm and Deflated-Sharpe corrections for the number of
 strategies tested. Zero of sixteen passed. Momentum reproduced its published in-sample result; size and
 value reproduced partly; out-of-sample returns were 23-50% below in-sample for the three whose published
-figures we could confirm. A second pre-registered study asked whether the failures, combined by equal
+figures we could confirm. For the other thirteen we could not confirm the published figure before the run, so
+those results are exploratory, not true replications. A second pre-registered study asked whether the failures, combined by equal
 weights, inverse volatility or diagonal mean-variance stacking, produce a winner on a sealed 2013-2022
 holdout read once. None of nine pre-specified combinations did (Hansen SPA p = 0.152). An unconstrained
 search over all 196,605 subset-method combinations found one with an in-sample Sharpe ratio of 1.09 that
@@ -260,6 +261,9 @@ after. Only the sealed holdout caught this.
 6. **Small batch.** Sixteen strategies is far fewer than the 200+ in Chen and Zimmermann. The
    registered extension (Appendix C) was meant to add four strategies on other data. Only one was run; the
    other three were **not run because of data cost**, so this paper says nothing about whether they work.
+7. **The registration was private.** It was committed to a local repository and not lodged with a registry or
+   published until the study was finished. Commit dates are set by the author's computer, so a reader can see
+   the order of the steps but cannot independently verify when they happened.
 
 ## 9. Conclusion
 
@@ -276,10 +280,10 @@ in the search can still fail out of sample. A sealed, single-read holdout is wha
 - Bailey, D., López de Prado, M. (2014). The deflated Sharpe ratio. *Journal of Portfolio Management* 40(5), 94-107.
 - Banz, R. (1981). The relationship between return and market value of common stocks. *Journal of Financial Economics* 9, 3-18.
 - Basu, S. (1977). Investment performance of common stocks in relation to their price-earnings ratios. *Journal of Finance* 32, 663-682.
-- Black, F., Jensen, M., Scholes, M. (1972). The capital asset pricing model: some empirical tests. In *Studies in the Theory of Capital Markets*.
+- Black, F., Jensen, M., Scholes, M. (1972). The capital asset pricing model: some empirical tests. In Jensen, M. (ed.), *Studies in the Theory of Capital Markets*, 79-121. New York: Praeger.
 - Bouman, S., Jacobsen, B. (2002). The Halloween indicator. *American Economic Review* 92, 1618-1635.
 - Chen, A., Zimmermann, T. (2022). Open source cross-sectional asset pricing. *Critical Finance Review* 11, 207-264.
-- Cliff, M., Cooper, M., Gulen, H. (2008). Return differences between trading and non-trading hours: like night and day. Working paper.
+- Cliff, M., Cooper, M., Gulen, H. (2008). Return differences between trading and non-trading hours: like night and day. Working paper, SSRN 1004081.
 - Cooper, M., Gulen, H., Schill, M. (2008). Asset growth and the cross-section of stock returns. *Journal of Finance* 63, 1609-1651.
 - De Bondt, W., Thaler, R. (1985). Does the stock market overreact? *Journal of Finance* 40, 793-805.
 - Faber, M. (2007). A quantitative approach to tactical asset allocation. *Journal of Wealth Management* 9(4), 69-79.
@@ -304,11 +308,17 @@ in the search can still fail out of sample. A sealed, single-read holdout is wha
 - Sloan, R. (1996). Do stock prices fully reflect information in accruals and cash flows about future earnings? *The Accounting Review* 71, 289-315.
 
 Journal, volume, pages and year were checked against Crossref on 2026-12-22 for every entry except Black,
-Jensen and Scholes (1972), Cliff, Cooper and Gulen (2008) and Holm (1979), which returned no match.
+Jensen and Scholes (1972), Cliff, Cooper and Gulen (2008) and Holm (1979), which are not indexed there under
+these titles. Those three were checked against other listings: the EconBiz library catalogue (chapter, pages
+79-121), a journal reference list that gives SSRN 1004081, and Holm's JSTOR record (4615733).
+
+**Tools.** The code, the analysis and the text were produced with an AI coding assistant (Claude) under the
+author's direction.
 
 ## Appendix A. Reproducibility: commit trail
 
-Repository `this repository` (local git). Each step is one commit, in this order:
+Each step is one commit in this repository, in this order. The public history is a cleaned copy of the private
+one: `PUBLIC_COPY_NOTES.md` lists what was masked and maps every original commit to its public one.
 
 | Commit | Step |
 |---|---|
@@ -323,6 +333,7 @@ Repository `this repository` (local git). Each step is one commit, in this order
 | `0feae3d` | Batch-3 registration (IBS on QQQ) |
 | `e51efab` | Data-source addenda, currency-momentum runner and tests; no returns computed |
 | `450ce75` | Currency-momentum verdict |
+| `29b6215` | Three paid-data tests recorded as not run |
 
 To reproduce, from the repository root:
 1. `python -c "from rep.data import fetch_and_split; fetch_and_split()"`. French files are revised yearly,
